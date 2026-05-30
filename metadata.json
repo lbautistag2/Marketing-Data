@@ -1,0 +1,5 @@
+{
+  "name": "Colombia Ad Market Forecaster 2017",
+  "description": "Expert-level dashboard for advertising investment forecasting in the Colombian market, featuring multivariate regression imputation, ETS/SARIMA modeling, and performance validation.",
+  "requestFramePermissions": []
+}
